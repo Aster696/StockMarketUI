@@ -1,0 +1,42 @@
+<nz-layout>
+    <nz-header class="d-flex justify-content-between align-items-center nav border-bottom border-dark-subtle">
+        <div class="d-flex align-items-center ms-4">
+            <div class="fs-5 cursor-pointer me-5">
+                <span class="fw-bold">Stock</span>
+                <span>Market</span>
+            </div>
+            <a href="#" class="nav-item-x">
+                Dashboard
+            </a>
+            <a href="#" class="nav-item-x">
+                Market
+            </a>
+            <a href="#" class="nav-item-x">
+                Portfolio
+            </a>
+            <a href="#" class="nav-item-x">
+                Transaction
+            </a>
+            <a href="#" class="nav-item-x">
+                News
+            </a>
+        </div>
+        <div class="d-flex align-items-center me-4">
+            <nz-input-group [nzPrefix]="prefixIconSearch" class="bg-light-subtle p-2 me-4 rounded-2">
+                <input type="text" nz-input placeholder="Search Market" class="border border-0 bg-light-subtle search-input"/>
+            </nz-input-group>
+            <ng-template #prefixIconSearch>
+                <i class="bi bi-search"></i>
+            </ng-template>
+            <div class="me-4">
+                <i class="bi bi-gear-fill"></i>
+            </div>
+            <div class="me-4">
+                <i class="bi bi-bell-fill"></i>
+            </div>
+            <div>
+                <i class="bi bi-person-circle fs-3"></i>
+            </div>
+        </div>
+    </nz-header>
+</nz-layout>
