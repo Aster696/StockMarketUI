@@ -1,24 +1,31 @@
 <div>
     <app-top-navigation></app-top-navigation>
     <div class="row w-100 p-4">
-        <div class="col-md-9 pb-4">
-            <h1>
-                <span class="fw-bold">
-                    👋Hi Rafael,
-                </span>
-                <span class="fw-light">
-                    Welcome Back
-                </span>
-            </h1>
-            <div>
-                Invest your money with small risk!
+        <div class="col-md-9">
+            <div class="row">
+                <div class="col-12 pe-0 pb-4">
+                    <h1>
+                        <span class="fw-bold">
+                            👋Hi Rafael,
+                        </span>
+                        <span class="fw-light">
+                            Welcome Back
+                        </span>
+                    </h1>
+                    <div>
+                        Invest your money with small risk!
+                    </div>
+                </div>
+                <div class="col-12 pe-0 pb-4">
+                    <app-data-cards></app-data-cards>
+                </div>
+                <div class="col-12 pe-0 pb-4">
+                    <app-stock-chart></app-stock-chart>
+                </div>
             </div>
         </div>
         <div class="col-md-3">
-            list
-        </div>
-        <div class="col-md-9">
-            <app-data-cards></app-data-cards>
+            <app-company-list></app-company-list>
         </div>
     </div>
 </div>

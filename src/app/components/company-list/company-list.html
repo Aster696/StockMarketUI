@@ -1,1 +1,84 @@
-<p>company-list works!</p>
+<div class="card border border-0 shadow">
+    <div class="card-body">
+        <!-- Nav Pills -->
+        <ul class="nav nav-pills mb-3" id="stockTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button 
+                    (click)="active_route = 'most-viewed'"
+                    [ngClass]="active_route === 'most-viewed' ? 'bg-black bg-gradient text-white' : ''"
+                    class="nav-link text-dark" 
+                    id="most-viewed-tab" 
+                    data-bs-toggle="pill" 
+                    data-bs-target="#most-viewed" 
+                    type="button" 
+                    role="tab"
+                >
+                    Most Viewed
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button 
+                    (click)="active_route = 'top-gainers'"
+                    [ngClass]="active_route === 'top-gainers' ? 'bg-black bg-gradient text-white' : ''"
+                    class="nav-link text-dark" 
+                    id="top-gainers-tab" 
+                    data-bs-toggle="pill" 
+                    data-bs-target="#top-gainers" 
+                    type="button" 
+                    role="tab"
+                >
+                    Top Gainers
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button 
+                    (click)="active_route = 'top-losers'"
+                    [ngClass]="active_route === 'top-losers' ? 'bg-black bg-gradient text-white' : ''"
+                    class="nav-link text-dark" 
+                    id="top-losers-tab" 
+                    data-bs-toggle="pill" 
+                    data-bs-target="#top-losers" 
+                    type="button" 
+                    role="tab"
+                >
+                    Top Losers
+                </button>
+            </li>
+        </ul>
+        
+        <!-- Tab Content -->
+        <div class="tab-content" id="stockTabsContent">
+            <div class="tab-pane fade" [ngClass]="active_route === 'most-viewed' ? 'show active' : ''" id="most-viewed" role="tabpanel">
+                @for(data of company_list; track data) {
+                    <div class="d-flex justify-content-between align-items center mb-4">
+                        <div class="d-flex justify-content-center">
+                            <div class="me-2">
+                                <img [src]="data.img" [alt]="data.name" width="45px">
+                            </div>
+                            <div class="fw-bold">
+                                {{data.name}}
+                                <div class="font-12px fw-light">
+                                    {{data.sub_name}}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="fw-bold text-end">
+                            {{data.price}}
+                            <div [ngClass]="data.trend_color" class="font-12px fw-light">
+                                {{data.trend}} 
+                                <i [class]="data.arrow"></i>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+            <div class="tab-pane fade" [ngClass]="active_route === 'top-gainers' ? 'show active' : ''" id="top-gainers" role="tabpanel">
+                <p>Content for Top Gainers...</p>
+            </div>
+            <div class="tab-pane fade" [ngClass]="active_route === 'top-losers' ? 'show active' : ''" id="top-losers" role="tabpanel">
+                <p>Content for Top Losers...</p>
+            </div>
+        </div>
+  
+    </div>
+</div>

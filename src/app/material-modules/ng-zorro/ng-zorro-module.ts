@@ -5,6 +5,8 @@ import { NzButtonModule } from 'ng-zorro-antd/button';
 import { NzIconModule, NZ_ICONS } from 'ng-zorro-antd/icon';
 import { NzInputModule } from 'ng-zorro-antd/input';
 import { HomeOutline, FundOutline, StockOutline } from '@ant-design/icons-angular/icons';
+import { NzTabsModule } from 'ng-zorro-antd/tabs';
+
 
 const icons = [HomeOutline, FundOutline, StockOutline];
 
@@ -12,7 +14,8 @@ const ZorroModules = [
   NzLayoutModule,
   NzIconModule,
   NzButtonModule,
-  NzInputModule
+  NzInputModule,
+  NzTabsModule,
 ];
 
 @NgModule({
