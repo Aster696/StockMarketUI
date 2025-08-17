@@ -47,11 +47,10 @@ a {
 
 // font size
 @for $i from 1 through 100 {
-    .font-#{i}px {
-        font-size: #{i}px !important;
+    .font-#{$i}px {
+      font-size: #{$i}px !important;
     }
 }
-
 // background color
 .bg-purple-gradient {
     background: linear-gradient(

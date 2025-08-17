@@ -1,4 +1,16 @@
 .chart {
     width: 100%;
     height: 50vh;
+    // background: linear-gradient(to bottom, rgba(142, 93, 232, 0.0), rgba(142, 93, 232, 0.4));
+}
+
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: 20px;
+    padding-right: 80px;
+    padding-left: 80px;
+    z-index: 999;
 }
