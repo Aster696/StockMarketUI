@@ -46,7 +46,7 @@ export class CompanyList {
       sub_name: 'NYSE: KO',
       price: '$55,24',
       trend: '0.97%',
-      trend_color: 'text-warning',
+      trend_color: 'text-danger',
       arrow: 'bi bi-arrow-down',
     },
     {
@@ -55,7 +55,7 @@ export class CompanyList {
       sub_name: 'NASDAQ: PEP',
       price: '$159,62',
       trend: '1.11%',
-      trend_color: 'text-warning',
+      trend_color: 'text-danger',
       arrow: 'bi bi-arrow-down',
     },
     {
