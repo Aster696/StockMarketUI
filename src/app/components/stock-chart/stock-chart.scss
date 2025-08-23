@@ -1,7 +1,6 @@
 .chart {
-    width: 100%;
+    width: 100% !important;
     height: 50vh;
-    // background: linear-gradient(to bottom, rgba(142, 93, 232, 0.0), rgba(142, 93, 232, 0.4));
 }
 
 .header {
@@ -13,4 +12,14 @@
     padding-right: 80px;
     padding-left: 80px;
     z-index: 999;
+}
+
+@media (max-width: 768px) {
+    .header {
+        display: block;
+        justify-content: space-evenly;
+        position: relative;
+        top: 0;
+        padding: 10px;
+    }
 }
