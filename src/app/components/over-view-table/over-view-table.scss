@@ -1,0 +1,10 @@
+.overview {
+    display: flex;
+    justify-content: end;
+}
+
+@media (max-width: 768px) {
+    .overview {
+        justify-content: start;
+    }
+}
